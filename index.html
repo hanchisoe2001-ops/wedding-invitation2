@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#210d19">
+<title>Yaw Han & Ei Ei Win — A Wedding Celebration</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&family=Noto+Serif+Myanmar:wght@300;400;500&display=swap');
+:root{--night:#210d19;--wine:#3a1428;--rose:#d9a0aa;--pink:#f1cbd0;--gold:#d8b77c;--ivory:#fff7ef;--muted:#c9aeb5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--night);color:var(--ivory);font-family:'DM Sans',sans-serif;font-weight:300}button,a{font:inherit}a{color:inherit;text-decoration:none}
+.serif{font-family:'Cormorant Garamond',serif}.mm{font-family:'Noto Serif Myanmar',serif}
+#petals{position:fixed;inset:0;z-index:8;pointer-events:none}
+.nav{position:absolute;top:0;left:0;width:100%;z-index:5;padding:24px 5vw;display:flex;justify-content:space-between;align-items:center;color:#f8e9e5;font-size:10px;letter-spacing:.22em;text-transform:uppercase}
+.nav .monogram{font:24px 'Cormorant Garamond';letter-spacing:.08em;color:var(--gold)}
+.nav a{opacity:.8}.sound{position:fixed;right:22px;bottom:22px;z-index:12;border:1px solid #d8b77c70;background:#210d19d9;color:var(--ivory);border-radius:40px;padding:12px 17px;letter-spacing:.12em;text-transform:uppercase;font-size:9px;cursor:pointer;backdrop-filter:blur(12px)}
+.hero{min-height:100svh;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#6d3045 0%,#3a172b 36%,#210d19 74%)}
+.hero:before{content:"";position:absolute;inset:4.5%;border:1px solid #d8b77c55;pointer-events:none}
+.hero:after{content:"";position:absolute;inset:5.2%;border:1px solid #d8b77c22;pointer-events:none}
+.hero-glow{position:absolute;width:min(80vw,780px);aspect-ratio:1;border-radius:50%;border:1px solid #e7c4c033;box-shadow:0 0 100px #e7a9bd18,inset 0 0 90px #e7a9bd0b}
+.hero-content{position:relative;z-index:2;padding:100px 20px 70px;animation:heroIn 1.8s both}
+@keyframes heroIn{from{opacity:0;transform:translateY(24px);filter:blur(8px)}to{opacity:1;transform:none;filter:blur(0)}}
+.kicker{font-size:9px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold)}
+.hero .intro{margin:25px 0 22px;color:#f1d8d7;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+.names{font:clamp(58px,11vw,145px)/.78 'Cormorant Garamond',serif;font-weight:300;letter-spacing:-.055em;margin:0;color:#fff2e9}
+.names .and{display:block;font-size:.42em;line-height:1.7;font-style:italic;color:var(--gold);letter-spacing:0}
+.hero-date{margin-top:35px;color:#f0d8d4;letter-spacing:.3em;font-size:10px}
+.hero-mm{margin:28px 0 0;color:#eacbd0;font-size:13px}
+.enter{display:inline-flex;align-items:center;gap:18px;margin-top:50px;padding:14px 22px;border:1px solid #d8b77c88;color:var(--ivory);font-size:9px;letter-spacing:.22em;text-transform:uppercase;transition:.3s}
+.enter:hover{background:var(--gold);color:var(--night)}
+.enter span{font-size:17px}
+.scroll-note{position:absolute;bottom:25px;left:50%;transform:translateX(-50%);font-size:8px;letter-spacing:.3em;color:#c9aeb5;text-transform:uppercase;white-space:nowrap}
+.section{padding:130px 7vw;position:relative}
+.section-inner{max-width:1080px;margin:auto}
+.center{text-align:center}
+.overline{font-size:9px;letter-spacing:.35em;color:var(--gold);text-transform:uppercase}
+.heading{font:clamp(48px,7vw,88px)/.9 'Cormorant Garamond',serif;font-weight:300;letter-spacing:-.035em;margin:22px 0;color:var(--ivory)}
+.copy{max-width:570px;margin:25px auto 0;color:#d6bdc3;font-size:13px;line-height:2}
+.story{background:var(--ivory);color:var(--night);text-align:center}
+.story .heading{color:var(--wine)}.story .copy{color:#725c63}
+.flower-mark{color:#b77a88;font-size:24px;margin:20px 0}
+.storyline{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;max-width:740px;margin:60px auto 0}
+.storyline .line{height:1px;background:#cfaeb4}.storyline .heart{font:38px 'Cormorant Garamond';color:#b77a88}
+.count-section{background:linear-gradient(135deg,#321326,#210d19 65%);text-align:center}
+.count-grid{display:grid;grid-template-columns:repeat(4,1fr);max-width:760px;margin:55px auto 0;border-top:1px solid #d8b77c55;border-bottom:1px solid #d8b77c55}
+.unit{padding:27px 10px}.unit+.unit{border-left:1px solid #d8b77c33}
+.unit strong{display:block;font:clamp(42px,7vw,76px)/1 'Cormorant Garamond';font-weight:300;color:var(--pink)}
+.unit span{display:block;margin-top:12px;font-size:8px;letter-spacing:.3em;color:var(--gold);text-transform:uppercase}
+.details{background:#f4e5e2;color:var(--wine)}
+.details .heading{color:var(--wine)}
+.detail-layout{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#d8b77c70;margin-top:55px;border:1px solid #d8b77c70}
+.detail-card{background:#f4e5e2;text-align:center;padding:48px 25px}
+.detail-card .symbol{font:32px 'Cormorant Garamond';color:#a66a7b}
+.detail-card h3{font:30px 'Cormorant Garamond';font-weight:400;margin:15px 0 8px}
+.detail-card p{font-size:12px;line-height:1.9;color:#775d65;margin:0}
+.detail-card .mm{margin-top:12px}
+.location{background:#2b1020}
+.map-placeholder{margin:45px auto 0;max-width:850px;min-height:230px;border:1px solid #d8b77c55;display:grid;place-items:center;text-align:center;padding:35px;background:radial-gradient(ellipse at center,#633047,#2b1020 70%)}
+.map-placeholder .pin{font-size:28px;color:var(--gold)}
+.map-placeholder p{color:#d9c2c8;font-size:12px;line-height:1.9}
+.map-link{display:inline-block;margin-top:10px;border-bottom:1px solid var(--gold);padding-bottom:5px;color:var(--gold);font-size:9px;letter-spacing:.2em;text-transform:uppercase}
+.rsvp-section{background:#f6e9e7;color:var(--wine)}
+.rsvp-section .heading{color:var(--wine)}
+.rsvp-box{max-width:680px;margin:45px auto 0;padding:clamp(25px,5vw,55px);border:1px solid #d7b9b5;background:#fffaf6}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:block;font-size:9px;letter-spacing:.16em;text-transform:uppercase;margin:15px 0 8px;color:#76505c}
+input,select,textarea{width:100%;border:0;border-bottom:1px solid #d7b9b5;background:transparent;padding:13px 2px;color:#432333;outline:none;font:13px 'DM Sans'}
+textarea{resize:vertical}
+.submit{display:block;width:100%;margin-top:30px;padding:16px;border:0;background:var(--wine);color:white;text-transform:uppercase;letter-spacing:.2em;font-size:9px;cursor:pointer}
+#msg{text-align:center;min-height:22px;margin:15px 0 0;color:#784b5d;font-size:12px}
+.end{padding:95px 20px;text-align:center;background:#1b0913}
+.end .finalnames{font:clamp(42px,8vw,86px)/.95 'Cormorant Garamond';color:var(--pink);margin:24px 0}
+.end p{font-size:9px;letter-spacing:.3em;color:var(--gold);text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(35px);transition:opacity 1s ease,transform 1s ease}.reveal.show{opacity:1;transform:none}
+@media(max-width:650px){.nav{padding:18px 7vw}.nav .links{display:none}.section{padding:90px 7vw}.count-grid{grid-template-columns:repeat(2,1fr)}.unit:nth-child(3){border-left:0;border-top:1px solid #d8b77c33}.unit:nth-child(4){border-top:1px solid #d8b77c33}.detail-layout{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.hero .intro{letter-spacing:.18em}.names{font-size:clamp(58px,15vw,100px)}}
+
+.gallery{background:#1b0a14;padding:125px 6vw 135px;position:relative;overflow:hidden}
+.gallery:before{content:"";position:absolute;inset:28px;border:1px solid #d8b77c30;pointer-events:none}
+.gallery .section-inner{max-width:1160px;position:relative;z-index:1}
+.gallery-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:45px}
+.gallery-head .heading{margin-bottom:0}.gallery-note{max-width:240px;color:#c9aeb5;font-size:11px;line-height:1.9;text-align:right}
+.photo-grid{display:grid;grid-template-columns:1.25fr .9fr .9fr;grid-template-rows:280px 280px;gap:14px}
+.photo{position:relative;overflow:hidden;background:#321326;border:1px solid #d8b77c45}
+.photo:first-child{grid-row:1/3}.photo img{width:100%;height:100%;display:block;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1),filter .7s;filter:saturate(.88)}
+.photo:hover img{transform:scale(1.045);filter:saturate(1.05)}
+.photo:after{content:"";position:absolute;inset:0;border:9px solid #fff1;pointer-events:none}
+.photo figcaption{position:absolute;left:17px;bottom:16px;color:#fff8f0;font:italic 20px 'Cormorant Garamond';text-shadow:0 2px 12px #0009;z-index:1}
+.gallery-foot{text-align:center;margin-top:34px;color:#d8b77c;font:italic 21px 'Cormorant Garamond';letter-spacing:.05em}
+@media(max-width:760px){.gallery{padding:90px 7vw}.gallery:before{inset:14px}.gallery-head{display:block}.gallery-note{text-align:left;margin-top:15px}.photo-grid{grid-template-columns:1fr 1fr;grid-template-rows:330px 210px 210px}.photo:first-child{grid-column:1/3;grid-row:auto}.photo figcaption{font-size:17px}}
+@media(max-width:420px){.photo-grid{grid-template-rows:280px 170px 170px;gap:9px}}
+
+
+/* CINEMATIC LUXURY INTERACTIONS */
+:root{--gold-bright:#f0d49a}body{overflow-x:hidden}.nav{position:fixed;transition:background .4s,padding .4s,backdrop-filter .4s}.nav.scrolled{padding-top:14px;padding-bottom:14px;background:rgba(27,9,19,.84);backdrop-filter:blur(18px);border-bottom:1px solid #d8b77c22}.nav a{transition:color .25s}.nav a:hover{color:var(--gold-bright)}.hero{isolation:isolate}.hero-glow{animation:halo 12s ease-in-out infinite alternate}@keyframes halo{from{transform:scale(.94) rotate(-8deg);opacity:.55}to{transform:scale(1.08) rotate(8deg);opacity:1}}.names{text-shadow:0 8px 45px #0005}.hero-date{display:inline-block;border-top:1px solid #d8b77c66;border-bottom:1px solid #d8b77c66;padding:14px 20px}.enter{position:relative;overflow:hidden}.enter:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 20%,#fff4 50%,transparent 80%);transform:translateX(-120%);transition:transform .7s}.enter:hover:before{transform:translateX(120%)}.flower-mark{font-size:30px;animation:flowerTurn 18s linear infinite}@keyframes flowerTurn{to{transform:rotate(360deg)}}.unit strong{font-variant-numeric:tabular-nums;text-shadow:0 0 30px #e9b8c333}.detail-card{transition:background .35s,transform .35s}.detail-card:hover{background:#fff8f1;transform:translateY(-4px)}.gallery{background:radial-gradient(ellipse at 50% 40%,#3b1b2b,#1b0a14 72%)}.photo{cursor:zoom-in;box-shadow:0 18px 50px #0003;transition:transform .5s,border-color .5s}.photo:hover{transform:translateY(-5px);border-color:#e9cb91}.photo img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .7s}.photo:hover img{transform:scale(1.07)}.photo:before{content:"VIEW PHOTO ↗";position:absolute;right:14px;top:14px;z-index:2;padding:8px 10px;background:#210d19a8;color:#fff7ef;font-size:8px;letter-spacing:.16em;opacity:0;transform:translateY(-5px);transition:.35s}.photo:hover:before{opacity:1;transform:none}.photo figcaption{font-size:23px}.gallery-foot{font-size:24px;color:#e9c78e}.rsvp-box{box-shadow:0 24px 70px #3a142815}.submit{transition:background .3s,letter-spacing .3s}.submit:hover{background:#6a2945;letter-spacing:.25em}.sound{box-shadow:0 10px 35px #0005;transition:transform .25s,background .25s}.sound:hover{transform:translateY(-3px);background:#4b2035}.end{position:relative;overflow:hidden}.end:before{content:"♡";position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);font:340px 'Cormorant Garamond';color:#d8b77c08;pointer-events:none}.scroll-progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,#b77a88,#f0d49a);z-index:30}.pointer-glow{position:fixed;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,#e8b8c312,transparent 68%);pointer-events:none;z-index:0;transform:translate(-50%,-50%);opacity:0;transition:opacity .4s}.lightbox{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:24px;background:rgba(12,5,10,.94);backdrop-filter:blur(16px);opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}.lightbox.open{opacity:1;visibility:visible}.lightbox img{max-width:min(90vw,1000px);max-height:82vh;object-fit:contain;box-shadow:0 25px 90px #0009;border:1px solid #d8b77c66}.lightbox-caption{position:absolute;bottom:5vh;color:#f7e8dc;font:italic 24px 'Cormorant Garamond'}.lightbox-close{position:absolute;right:25px;top:20px;border:1px solid #d8b77c88;background:#210d19;color:#fff7ef;border-radius:50%;width:44px;height:44px;font-size:23px;cursor:pointer}@media(max-width:520px){.hero-date{font-size:8px;letter-spacing:.16em}.photo figcaption{font-size:18px}.gallery-foot{font-size:19px}.lightbox-caption{font-size:19px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+.music-gate{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;text-align:center;padding:28px;background:radial-gradient(ellipse at center,#492235f5,#170811fa 72%);color:#f8eee5;transition:opacity .8s,visibility .8s}.music-gate.hidden{opacity:0;visibility:hidden;pointer-events:none}.music-gate-inner{max-width:420px}.music-gate .gate-mark{font:italic 68px 'Cormorant Garamond',serif;color:#e8c98b}.music-gate .gate-kicker{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:#d9b87e}.music-gate .gate-title{font:italic 34px 'Cormorant Garamond',serif;margin:20px 0}.music-gate button{border:1px solid #d8b77c;background:transparent;color:#f8eee5;padding:15px 28px;letter-spacing:.2em;text-transform:uppercase;font-size:10px;cursor:pointer}.music-gate .gate-note{font-size:10px;color:#c8aeb6;margin-top:16px;letter-spacing:.08em}
+</style>
+</head>
+<body>
+<div class="music-gate" id="musicGate"><div class="music-gate-inner"><div class="gate-mark">Y &amp; E</div><div class="gate-kicker">A celebration of love</div><div class="gate-title">You are warmly invited</div><button type="button" id="enterInvitation">Open invitation · ♫</button><div class="gate-note">Tap to enter with our wedding soundtrack</div></div></div>
+<div class="scroll-progress" id="scrollProgress"></div><div class="pointer-glow" id="pointerGlow"></div><canvas id="petals"></canvas>
+<nav class="nav"><div class="monogram">Y <span style="color:#d8b77c">&amp;</span> E</div><div class="links"><a href="#story">OUR STORY</a>　　<a href="#gallery">GALLERY</a>　　<a href="#details">THE DAY</a>　　<a href="#rsvp">RSVP</a></div><div class="kicker">08 · 05 · 2030</div></nav>
+<header class="hero" id="top">
+ <div class="hero-glow"></div>
+ <div class="hero-content">
+  <div class="kicker">A celebration of love · 2030</div>
+  <p class="intro">Together with our families</p>
+  <h1 class="names">Yaw Han<span class="and">&amp;</span>Ei Ei Win</h1>
+  <div class="hero-date">WEDNESDAY　·　MAY 08　·　2030</div>
+  <p class="hero-mm mm">မင်္ဂလာဦး ဖိတ်ကြားလွှာ</p>
+  <a class="enter" href="#story">Discover our invitation <span>↘</span></a>
+ </div>
+ <div class="scroll-note">Scroll to explore　↓</div>
+</header>
+<section class="section story" id="story"><div class="section-inner reveal">
+ <div class="overline">A note from the couple</div><h2 class="heading">A day made<br>for love.</h2><div class="flower-mark">✿</div>
+ <p class="copy mm">ချစ်ခြင်းမေတ္တာများဖြင့် ဘဝခရီးလမ်းသစ်ကို အတူတကွ စတင်လျှောက်လှမ်းမည့် ကျွန်ုပ်တို့၏ မင်္ဂလာနေ့လေးတွင် မိသားစု၊ မိတ်ဆွေများနှင့်အတူ အမှတ်တရများ ဖန်တီးချင်ပါသည်။</p>
+ <p class="copy">With joyful hearts, we invite you to be part of the beginning of our forever. Your presence will make our day truly unforgettable.</p>
+ <div class="storyline"><div class="line"></div><div class="heart">♡</div><div class="line"></div></div>
+</div></section>
+
+<section class="gallery" id="gallery"><div class="section-inner reveal">
+ <div class="gallery-head"><div><div class="overline">A glimpse of our forever</div><h2 class="heading">Our love, in frames.</h2></div><p class="gallery-note">A few moments, a lifetime of memories.<br><span class="mm">တို့နှစ်ဦးရဲ့ အမှတ်တရ ပုံရိပ်လေးများ</span></p></div>
+ <div class="photo-grid">
+  <figure class="photo"><img src="photo-01.webp" alt="The couple embracing in a garden at golden hour" loading="lazy"><figcaption>Golden hour, golden hearts</figcaption></figure>
+  <figure class="photo"><img src="photo-02.webp" alt="The couple sharing a moment seated together" loading="lazy"><figcaption>Simply us</figcaption></figure>
+  <figure class="photo"><img src="photo-03.webp" alt="The groom gently lifting the bride's veil" loading="lazy"><figcaption>A promise of forever</figcaption></figure>
+  <figure class="photo"><img src="photo-04.webp" alt="The newlyweds holding a bouquet together" loading="lazy"><figcaption>Side by side</figcaption></figure>
+ </div>
+ <div class="gallery-foot">“Every love story is beautiful, but ours is our favourite.”</div>
+</div></section>
+
+<section class="section count-section center"><div class="section-inner reveal">
+ <div class="overline">The beginning of forever</div><h2 class="heading">Counting down</h2><p class="copy">Until we say “I do”.</p>
+ <div class="count-grid"><div class="unit"><strong id="days">—</strong><span>Days</span></div><div class="unit"><strong id="hours">—</strong><span>Hours</span></div><div class="unit"><strong id="mins">—</strong><span>Minutes</span></div><div class="unit"><strong id="secs">—</strong><span>Seconds</span></div></div>
+</div></section>
+<section class="section details center" id="details"><div class="section-inner reveal">
+ <div class="overline">Please join us</div><h2 class="heading">The celebration</h2><p class="copy mm" style="color:#775d65">မင်္ဂလာအခမ်းအနားသို့ ကြွရောက်ချီးမြှင့်ပေးပါရန် လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။</p>
+ <div class="detail-layout">
+  <article class="detail-card"><div class="symbol">✧</div><h3>The date</h3><p>Wednesday<br>May 08, 2030</p><p class="mm">ဗုဒ္ဓဟူးနေ့၊ မေလ ၈ ရက်</p></article>
+  <article class="detail-card"><div class="symbol">◷</div><h3>The time</h3><p>To be announced</p><p class="mm">အချိန်ကို ထပ်မံအသိပေးပါမည်။</p></article>
+  <article class="detail-card" style="grid-column:1/-1"><div class="symbol">⌖</div><h3>The venue</h3><p id="venue">Venue details coming soon</p><p class="mm">ကျင်းပမည့်နေရာကို ထပ်မံအသိပေးပါမည်။</p></article>
+ </div>
+</div></section>
+<section class="section location center"><div class="section-inner reveal"><div class="overline">Find your way</div><h2 class="heading">Meet us there.</h2><div class="map-placeholder"><div><div class="pin">⌖</div><p>Our celebration location will be announced soon.<br><span class="mm">မင်္ဂလာပွဲကျင်းပမည့် နေရာကို မကြာမီ ဖော်ပြပေးပါမည်။</span></p><a class="map-link" href="https://www.google.com/maps" target="_blank" rel="noopener">Open Google Maps ↗</a></div></div></div></section>
+<section class="section rsvp-section center" id="rsvp"><div class="section-inner reveal">
+ <div class="overline">Kindly respond</div><h2 class="heading">Will you join us?</h2><p class="copy mm" style="color:#775d65">တက်ရောက်နိုင်ခြင်း ရှိ၊ မရှိ ပြန်လည်အကြောင်းကြားပေးပါရန် မေတ္တာရပ်ခံအပ်ပါသည်။</p>
+ <form class="rsvp-box" id="rsvpForm"><div class="formgrid"><div><label for="guest">Your name / အမည်</label><input id="guest" required placeholder="Full name"></div><div><label for="attend">Your response</label><select id="attend" required><option value="">Choose one</option><option>Joyfully accepts</option><option>Regretfully declines</option></select></div></div>
+ <div class="formgrid"><div><label for="count">Number of guests</label><select id="count"><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></div><div><label for="contact">Contact (optional)</label><input id="contact" placeholder="Phone or email"></div></div>
+ <label for="message">A little note</label><textarea id="message" rows="3" placeholder="Your wishes for the couple..."></textarea><button class="submit">Send your response</button><p id="msg" role="status"></p><p style="font-size:10px;color:#987b83;line-height:1.7">This is a visual RSVP demo. Connect a form endpoint or database to receive and store guest replies.</p>
+ </form>
+</div></section>
+<footer class="end"><div class="kicker">With love, always</div><div class="finalnames">Yaw Han <span style="color:#d8b77c">&amp;</span> Ei Ei Win</div><p>08 · 05 · 2030　—　FOREVER BEGINS</p><div class="mm" style="font-size:12px;color:#c9aeb5;margin-top:30px">လာရောက်ချီးမြှင့်ပေးသည့်အတွက် ကျေးဇူးအထူးတင်ရှိပါသည်။</div></footer>
+<audio id="weddingAudio" autoplay preload="auto" loop><source src="wedding-music.m4a" type="audio/mp4"></audio>
+<button class="sound" id="sound" type="button" aria-pressed="false">♫ Play music</button>
+<script>
+const wedding=new Date('2030-05-08T00:00:00+06:30').getTime();
+function tick(){let d=wedding-Date.now();if(d<0)d=0;const vals={days:Math.floor(d/86400000),hours:Math.floor(d/3600000)%24,mins:Math.floor(d/60000)%60,secs:Math.floor(d/1000)%60};for(const [id,v] of Object.entries(vals))document.getElementById(id).textContent=String(v).padStart(2,'0')}
+tick();setInterval(tick,1000);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('rsvpForm').addEventListener('submit',e=>{e.preventDefault();const name=document.getElementById('guest').value.trim();const response=document.getElementById('attend').value;document.getElementById('msg').textContent=`Thank you, ${name}. Your response is: ${response}. Please contact the couple to confirm.`;e.target.reset()});
+// Floating petals
+const canvas=document.getElementById('petals'),ctx=canvas.getContext('2d');let w,h,petals=[];
+function resize(){w=canvas.width=innerWidth*devicePixelRatio;h=canvas.height=innerHeight*devicePixelRatio;canvas.style.width=innerWidth+'px';canvas.style.height=innerHeight+'px';petals=Array.from({length:Math.min(42,Math.floor(innerWidth/22))},()=>({x:Math.random()*w,y:Math.random()*h,r:(3+Math.random()*5)*devicePixelRatio,v:.35+Math.random()*.8,a:Math.random()*6.28,spin:(Math.random()-.5)*.018}))}
+function draw(){ctx.clearRect(0,0,w,h);for(const p of petals){p.y+=p.v*devicePixelRatio;p.x+=Math.sin(p.a)*.5*devicePixelRatio;p.a+=p.spin;if(p.y>h+20){p.y=-20;p.x=Math.random()*w}ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.a);ctx.fillStyle='rgba(239,184,197,.48)';ctx.beginPath();ctx.ellipse(0,0,p.r*.65,p.r,0,0,Math.PI*2);ctx.fill();ctx.restore()}requestAnimationFrame(draw)}
+resize();addEventListener('resize',resize);draw();
+// Try audible autoplay. If the browser blocks it, a one-tap entrance starts the soundtrack.
+const weddingAudio=document.getElementById('weddingAudio');
+const soundButton=document.getElementById('sound');
+const musicGate=document.getElementById('musicGate');
+function syncMusicButton(){soundButton.textContent=weddingAudio.paused?'♫ Play music':'♫ Pause music';soundButton.setAttribute('aria-pressed',String(!weddingAudio.paused));}
+async function startWeddingMusic(){try{await weddingAudio.play();syncMusicButton();musicGate.classList.add('hidden');setTimeout(()=>musicGate.remove(),900);return true;}catch(err){syncMusicButton();return false;}}
+startWeddingMusic();
+document.getElementById('enterInvitation').addEventListener('click',startWeddingMusic);
+soundButton.addEventListener('click',async()=>{if(weddingAudio.paused){await startWeddingMusic();}else{weddingAudio.pause();syncMusicButton();}});
+weddingAudio.addEventListener('play',syncMusicButton);weddingAudio.addEventListener('pause',syncMusicButton);
+// Scroll progress + glass navigation
+const nav=document.querySelector('.nav'),progress=document.getElementById('scrollProgress'),pointerGlow=document.getElementById('pointerGlow');function updateScroll(){const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%';nav.classList.toggle('scrolled',scrollY>35)}addEventListener('scroll',updateScroll,{passive:true});updateScroll();if(matchMedia('(pointer:fine)').matches){addEventListener('pointermove',e=>{pointerGlow.style.left=e.clientX+'px';pointerGlow.style.top=e.clientY+'px';pointerGlow.style.opacity='.9'},{passive:true});addEventListener('pointerleave',()=>pointerGlow.style.opacity='0')}const lightbox=document.getElementById('lightbox'),lightboxImage=document.getElementById('lightboxImage'),lightboxCaption=document.getElementById('lightboxCaption');function closeLightbox(){lightbox.classList.remove('open');document.body.style.overflow=''}document.querySelectorAll('.photo').forEach(card=>card.addEventListener('click',()=>{const img=card.querySelector('img');lightboxImage.src=img.currentSrc||img.src;lightboxImage.alt=img.alt;lightboxCaption.textContent=card.querySelector('figcaption')?.textContent||'';lightbox.classList.add('open');document.body.style.overflow='hidden'}));document.getElementById('lightboxClose').addEventListener('click',closeLightbox);lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox()});addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});
+</script>
+<div class="lightbox" id="lightbox" aria-modal="true" role="dialog" aria-label="Wedding photograph"><button class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button><img id="lightboxImage" alt="Wedding photograph enlarged"><div class="lightbox-caption" id="lightboxCaption"></div></div></body>
+</html>
